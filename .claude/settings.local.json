@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:mui.com)",
+      "Bash(pnpm add:*)",
+      "Bash(pnpm build:*)",
+      "Bash(rm:*)"
+    ]
+  }
+}
